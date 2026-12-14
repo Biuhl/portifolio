@@ -1073,3 +1073,15 @@ a {
         gap: 1rem;
     }
 }
+
+
+/* Correções 2026-12-14 */
+/* Âncoras não ficam escondidas atrás do header fixo */
+section[id] { scroll-margin-top: 90px; }
+/* Overlay do certificado não bloqueia o clique que abre o modal */
+.certificate-image-wrapper .image-overlay { pointer-events: none; }
+.certificate-img { cursor: zoom-in; }
+/* Rótulo visível nos cards de tecnologia (funciona no toque, sem hover) */
+.tech-card { flex-direction: column; width: 110px; height: auto; min-height: 110px; gap: 0.5rem; }
+.tech-label { font-size: 0.72rem; font-weight: 600; color: var(--text-secondary); text-align: center; line-height: 1.25; }
+.tech-card::after { display: none; }
